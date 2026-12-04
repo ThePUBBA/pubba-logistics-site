@@ -1,3 +1,9 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  # No hosted Phase 2 deployment is authorized. Build hooks must not be invoked.
+  ignore = "test \"$BRANCH\" = \"codex/partner-recruiting-phase2\""
+
 [[headers]]
   for = "/*"
   [headers.values]
